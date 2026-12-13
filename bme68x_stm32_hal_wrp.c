@@ -7,10 +7,10 @@ uint8_t bme68x_read_cmd  = 0x0;
 
 /*---------------------------------------------------------------------------*/
 
-int32_t Bme68x_read_fptr_t(uint8_t reg_addr, uint8_t *reg_data, uint32_t length, void* intf_ptr, bme68x_dev *bme)
+int32_t Bme68x_read_fptr_t(uint8_t reg_addr, uint8_t *reg_data, uint32_t length, void* intf_ptr)
 {
-    BME68X_CHECK_NULL(bme)
     BME68X_CHECK_NULL(intf_ptr)
+    BME68X_CHECK_NULL(reg_data)
     if (length == 0) {
         return BME68X_E_INVALID_LENGTH;
     }
